@@ -53,3 +53,11 @@ env.bak/
 
 # macOS
 .DS_Store
+
+# Output logs
+eval_output.txt
+output.txt
+output2.txt
+
+# Vector Store
+chroma_db/
